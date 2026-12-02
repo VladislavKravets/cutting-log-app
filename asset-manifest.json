@@ -1,16 +1,14 @@
 {
   "files": {
-    "main.css": "/cutting-log-app/static/css/main.dada2c5d.css",
-    "main.js": "/cutting-log-app/static/js/main.4c074ae6.js",
+    "main.css": "/cutting-log-app/static/css/main.1d794758.css",
+    "main.js": "/cutting-log-app/static/js/main.d53a232d.js",
     "static/css/258.43bf6936.chunk.css": "/cutting-log-app/static/css/258.43bf6936.chunk.css",
-    "static/js/258.218896aa.chunk.js": "/cutting-log-app/static/js/258.218896aa.chunk.js",
+    "static/js/258.c8e5b967.chunk.js": "/cutting-log-app/static/js/258.c8e5b967.chunk.js",
     "static/css/133.cf27746b.chunk.css": "/cutting-log-app/static/css/133.cf27746b.chunk.css",
     "static/js/133.45fa0f76.chunk.js": "/cutting-log-app/static/js/133.45fa0f76.chunk.js",
     "static/css/999.55ee47dc.chunk.css": "/cutting-log-app/static/css/999.55ee47dc.chunk.css",
-    "static/js/999.a25910d9.chunk.js": "/cutting-log-app/static/js/999.a25910d9.chunk.js",
+    "static/js/999.5cc5b7be.chunk.js": "/cutting-log-app/static/js/999.5cc5b7be.chunk.js",
     "static/js/419.41e1df8e.chunk.js": "/cutting-log-app/static/js/419.41e1df8e.chunk.js",
-    "static/css/347.b2de336f.chunk.css": "/cutting-log-app/static/css/347.b2de336f.chunk.css",
-    "static/js/347.50ed4277.chunk.js": "/cutting-log-app/static/js/347.50ed4277.chunk.js",
     "static/css/782.177d9baf.chunk.css": "/cutting-log-app/static/css/782.177d9baf.chunk.css",
     "static/js/782.86155ac8.chunk.js": "/cutting-log-app/static/js/782.86155ac8.chunk.js",
     "static/js/105.1f90539e.chunk.js": "/cutting-log-app/static/js/105.1f90539e.chunk.js",
@@ -19,24 +17,22 @@
     "static/media/logo3.ico": "/cutting-log-app/static/media/logo3.9d7004c266c4146e37e8.ico",
     "static/media/logo.ico": "/cutting-log-app/static/media/logo.f2615a31d21592840916.ico",
     "index.html": "/cutting-log-app/index.html",
-    "main.dada2c5d.css.map": "/cutting-log-app/static/css/main.dada2c5d.css.map",
-    "main.4c074ae6.js.map": "/cutting-log-app/static/js/main.4c074ae6.js.map",
+    "main.1d794758.css.map": "/cutting-log-app/static/css/main.1d794758.css.map",
+    "main.d53a232d.js.map": "/cutting-log-app/static/js/main.d53a232d.js.map",
     "258.43bf6936.chunk.css.map": "/cutting-log-app/static/css/258.43bf6936.chunk.css.map",
-    "258.218896aa.chunk.js.map": "/cutting-log-app/static/js/258.218896aa.chunk.js.map",
+    "258.c8e5b967.chunk.js.map": "/cutting-log-app/static/js/258.c8e5b967.chunk.js.map",
     "133.cf27746b.chunk.css.map": "/cutting-log-app/static/css/133.cf27746b.chunk.css.map",
     "133.45fa0f76.chunk.js.map": "/cutting-log-app/static/js/133.45fa0f76.chunk.js.map",
     "999.55ee47dc.chunk.css.map": "/cutting-log-app/static/css/999.55ee47dc.chunk.css.map",
-    "999.a25910d9.chunk.js.map": "/cutting-log-app/static/js/999.a25910d9.chunk.js.map",
+    "999.5cc5b7be.chunk.js.map": "/cutting-log-app/static/js/999.5cc5b7be.chunk.js.map",
     "419.41e1df8e.chunk.js.map": "/cutting-log-app/static/js/419.41e1df8e.chunk.js.map",
-    "347.b2de336f.chunk.css.map": "/cutting-log-app/static/css/347.b2de336f.chunk.css.map",
-    "347.50ed4277.chunk.js.map": "/cutting-log-app/static/js/347.50ed4277.chunk.js.map",
     "782.177d9baf.chunk.css.map": "/cutting-log-app/static/css/782.177d9baf.chunk.css.map",
     "782.86155ac8.chunk.js.map": "/cutting-log-app/static/js/782.86155ac8.chunk.js.map",
     "105.1f90539e.chunk.js.map": "/cutting-log-app/static/js/105.1f90539e.chunk.js.map",
     "979.e16f3caa.chunk.js.map": "/cutting-log-app/static/js/979.e16f3caa.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.dada2c5d.css",
-    "static/js/main.4c074ae6.js"
+    "static/css/main.1d794758.css",
+    "static/js/main.d53a232d.js"
   ]
 }
